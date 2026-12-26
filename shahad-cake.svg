@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" role="img" aria-label="Glowing golden birthday cake">
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#382506"/><stop offset=".68" stop-color="#100b04"/><stop offset="1" stop-color="#050403"/></radialGradient>
+    <radialGradient id="glow"><stop stop-color="#f5c451" stop-opacity=".35"/><stop offset="1" stop-color="#f5c451" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.45" fill="#f5c451"/><circle cx="5.6" cy="5.3" r=".8" fill="#fff2bb"/></pattern>
+    <pattern id="top" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff3c4"/></pattern>
+    <filter id="shine" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <g id="candle"><path d="M0 0v24" stroke="#fff3c4" stroke-width="2.4" stroke-linecap="round"/><ellipse cy="-5" rx="3.1" ry="5.8" fill="#ffb629"/><ellipse cy="-5" rx="1.4" ry="3.6" fill="#fff6cf"/></g>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h360v440H0z"/>
+  <ellipse cx="180" cy="216" rx="162" ry="155" fill="url(#glow)"/>
+  <g fill="#ffe7a8">
+    <circle cx="36" cy="70" r="1.4"/><circle cx="68" cy="132" r="1"/><circle cx="294" cy="77" r="1.5"/><circle cx="322" cy="168" r="1"/><circle cx="23" cy="225" r="1"/>
+    <path d="m81 44 1.2 5 4.8 1.2-4.8 1.2-1.2 5-1.2-5-4.8-1.2 4.8-1.2zM277 117l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/>
+  </g>
+  <g id="cake">
+    <path d="M65 234v48c0 27 51 48 115 48s115-21 115-48v-48z" fill="url(#dots)"/>
+    <ellipse cx="180" cy="234" rx="115" ry="39" fill="url(#top)"/>
+    <path d="M65 234c0 22 51 39 115 39s115-17 115-39M65 282c0 27 51 48 115 48s115-21 115-48" fill="none" stroke="#ffe7a8" stroke-width="2" stroke-dasharray="2 4"/>
+    <path d="M98 181v48c0 19 37 34 82 34s82-15 82-34v-48z" fill="url(#dots)"/>
+    <ellipse cx="180" cy="181" rx="82" ry="29" fill="url(#top)"/>
+    <path d="M98 181c0 16 37 29 82 29s82-13 82-29M98 229c0 19 37 34 82 34s82-15 82-34" fill="none" stroke="#ffe7a8" stroke-width="2" stroke-dasharray="2 4"/>
+    <path d="M133 143v34c0 13 21 23 47 23s47-10 47-23v-34z" fill="url(#dots)"/>
+    <ellipse cx="180" cy="143" rx="47" ry="17" fill="url(#top)"/>
+    <path d="M133 143c0 9 21 17 47 17s47-8 47-17" fill="none" stroke="#fff3c4" stroke-width="2" stroke-dasharray="2 3"/>
+    <use href="#candle" x="153" y="114"/><use href="#candle" x="167" y="111"/><use href="#candle" x="181" y="110"/><use href="#candle" x="195" y="112"/><use href="#candle" x="209" y="115"/>
+  </g>
+  <path d="M58 337q122 28 244 0" fill="none" stroke="#d99726" stroke-opacity=".45"/>
+</svg>
